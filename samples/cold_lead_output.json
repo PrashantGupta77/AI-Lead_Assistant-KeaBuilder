@@ -1,0 +1,10 @@
+{
+  "lead_score": 0,
+  "lead_status": "cold",
+  "missing_fields": ["name", "email", "phone", "business_type", "budget", "message"],
+  "unclear_fields": ["timeline", "message"],
+  "reasoning": "Lead scored 0/100 due to missing key details, unclear intent, and lack of contact information.",
+  "personalized_response": "Hi there, thanks for reaching out to KeaBuilder. I’d be happy to help you, but I need a bit more information to suggest the right solution. Could you please share your name, email, business type, budget, and your goal? This will help us guide you more effectively.",
+  "recommended_action": "request_more_info",
+  "response_source": "fallback"
+}

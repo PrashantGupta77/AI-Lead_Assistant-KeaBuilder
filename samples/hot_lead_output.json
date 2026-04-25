@@ -1,0 +1,10 @@
+{
+  "lead_score": 95,
+  "lead_status": "hot",
+  "missing_fields": [],
+  "unclear_fields": [],
+  "reasoning": "Lead scored 95/100 based on high budget, urgent timeline, strong message intent, complete contact details, and clear business relevance.",
+  "personalized_response": "Hi Ankit, thanks for reaching out. It sounds like you're preparing for a SaaS launch and need a strong funnel with automation. We can definitely help you set this up quickly. The best next step would be a short discovery call to understand your product, audience, and goals so we can suggest the right approach. Let me know a convenient time to connect.",
+  "recommended_action": "sales_call",
+  "response_source": "llm"
+}

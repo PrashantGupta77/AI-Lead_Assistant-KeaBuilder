@@ -1,0 +1,10 @@
+{
+  "lead_score": 56,
+  "lead_status": "warm",
+  "missing_fields": [],
+  "unclear_fields": [],
+  "reasoning": "Lead scored 56/100 based on budget, timeline, message intent, contact completeness, and business relevance.",
+  "personalized_response": "Hi Neha, thanks for your interest in KeaBuilder. Your plan around Personal Branding sounds promising. A good next step would be to explore a few suitable funnel approaches and see what aligns best with your goals, budget, and timeline. I can share some examples to help you get started.",
+  "recommended_action": "nurture_email",
+  "response_source": "llm"
+}
